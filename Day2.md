@@ -8,6 +8,7 @@
 
 ## 作業内容
 1. 本日までのふりかえり、本日の計画
+    * ![本日までのふりかえり](wiki/images/Day2/PreviousRetrospective.JPG)
 1. ScrumとWaterFallについて情報共有
 1. インセプションデッキ検討
 1. 対象パラメータ検討
