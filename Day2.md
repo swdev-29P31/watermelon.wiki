@@ -15,7 +15,7 @@
 1. 対象パラメータ検討
 1. モデル検討
 1. ストーリ開発
-    * https://github.com/swdev-29P31/watermelon/wiki#pbl
+　　<a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day2/PBI.JPG"  target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day2/PBI.JPG" width=200></a>
 
 ## 決定事項  
 　　<a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day2/Planning.JPG"  target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day2/Planning.JPG" width=200></a>
