@@ -12,6 +12,7 @@
 1. 対象パラメータ検討
 1. モデル検討
 1. 実装  
+1. 今後の進め方検討
 
 ## 結果  
 * https://github.com/swdev-29P31/watermelon/commit/f6f580c05a13553b56850c2106ba89005a0049c5
