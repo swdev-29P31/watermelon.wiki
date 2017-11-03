@@ -1,6 +1,7 @@
 # シミュレータ開発
 
 ## 作業記録
+* [2017年11月02日 第6回](https://github.com/swdev-29P31/watermelon/wiki/Day6)
 * [2017年10月19日 第5回](https://github.com/swdev-29P31/watermelon/wiki/Day5)
 * [2017年10月12日 第4回](https://github.com/swdev-29P31/watermelon/wiki/Day4)
 * [2017年10月05日 第3回](https://github.com/swdev-29P31/watermelon/wiki/Day3)
