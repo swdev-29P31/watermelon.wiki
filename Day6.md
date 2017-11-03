@@ -13,7 +13,7 @@
 
 1. WFの見直し、100ものを4.5月で作る場合の基準を決定
     * 基準(今後はこれを基準にシミュレート)
-　　<a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day6/standard.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day6/standard.jpg" width=200></a>
+　　<a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day6/Standard.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day6/Standard.jpg" width=200></a>
 
 1. WFのモデルを検討
     * モデルの走り書き
