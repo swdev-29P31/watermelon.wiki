@@ -12,18 +12,18 @@
 　　  Goal：設計、モデルの再検討を決める
 
 1. WFの見直し、100ものを4.5月で作る場合の基準を決定
-    * 基準(今後はこれを基準にシミュレート)
+    * 基準(今後はこれを基準にシミュレート)  
 　　<a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day6/Standard.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day6/Standard.jpg" width=200></a>
 
 1. WFのモデルを検討
-    * モデルの走り書き
+    * モデルの走り書き  
 <a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day6/WFmodel.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day6/WFmodel.jpg" width=200></a> 
 
 1. Scrum見直し、再定義
-   *  定義した結果とモデルの走り書き
+   *  定義した結果とモデルの走り書き  
 　　<a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day6/ScrumModel.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day6/ScrumModel.jpg" width=200></a>  
 
-1. やりたいこと
+1. やりたいこと  
     <a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day6/goal.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day6/goal.jpg" width=200></a>  
 
 ## 宿題
