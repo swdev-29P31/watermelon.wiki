@@ -27,7 +27,7 @@
         * input: Sprint期間
         * output: 100spを完成させるまでの期間(何ヶ月かかるか)
     * 必要なVelocityを知りたい場合
-        * input: 100spを完成させるまでの期間(何ヶ月かかるか)
+        * input: 100spを完成させるまでの期間(何ヶ月で完成させる必要があるか)
         * output: Sprint期間
 
 ### Example
