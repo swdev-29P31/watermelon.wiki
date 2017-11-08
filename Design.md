@@ -11,8 +11,10 @@
 
 * 100sp
 
+### Example
+* ToDo
 
-### Scrum
+## Scrum
 1. *6人のチームは* 12 Story Point/Sprint(Velocity: 12)完成できる  
 *ToDo: 人数について話してない・・?6人と置いてしまっていい気がする*  
 
@@ -28,7 +30,7 @@
         * input: 100spを完成させるまでの期間(何ヶ月かかるか)
         * output: Sprint期間
 
-#### Example
+### Example
 * Total: 100
 * Sprint Period: 0.5 (month)
 * Velocity: 12
