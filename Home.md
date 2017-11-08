@@ -1,4 +1,6 @@
 # シミュレータ開発
+* [設計検討](https://github.com/swdev-29P31/watermelon/wiki/Design)
+* [モデル検討 (ブランチからうつしたいかも)](https://github.com/swdev-29P31/watermelon/wiki/Model)
 
 ## 作業記録
 * [2017年11月02日 第6回](https://github.com/swdev-29P31/watermelon/wiki/Day6)
