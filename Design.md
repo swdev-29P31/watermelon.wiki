@@ -2,20 +2,27 @@
 100 story point(sp)のプロダクトを完成させるためには以下の条件が成り立つと仮定する  
 
 ## Waterfall
-1. 人間は1ヶ月に、17という規模の設計(Design)を完成できる
-1. 人間は1ヶ月に、10という規模の製造(Implementation)を完成できる
-1. 人間は1ヶ月に、11という規模のテスト(Test)を完成できる
+1. 人間は(1ヶ月に?)、17という規模の設計(Design)を完成できる
+1. 人間は(1ヶ月に?)、10という規模の製造(Implementation)を完成できる
+1. 人間は(1ヶ月に?)、11という規模のテスト(Test)を完成できる
 
 ### WIP: ロジック
 1~3を満たすためのロジック  
-
-* 100sp
+1. 100spの設計を完成させるには 100design 必要である
+    * 100design 完成させるには(1ヶ月に?) `17`という規模の設計力が必要  
+**→ ToDo: Write Calculation Logic**  
+1. 100spの製造を完成させるには 100imprementation 必要である
+    * 100imprementation 完成させるには(1ヶ月に?)`10`という規模の製造力が必要  
+**→ ToDo: Write Calculation Logic**  
+1. 100spのテストを完成させるには 100test 必要である
+    * 100test 完成させるには(1ヶ月に?)`11`という規模のテスト力が必要  
+**→ ToDo: Write Calculation Logic**  
 
 ### Example
 * ToDo
 
 ## Scrum
-1. *6人のチームは* 12 Story Point/Sprint(Velocity: 12)完成できる  
+1. (6人のチームは?)12 Story Point/Sprint(Velocity: 12)完成できる  
 *ToDo: 人数について話してない・・?6人と置いてしまっていい気がする*  
 
 ### ロジック
