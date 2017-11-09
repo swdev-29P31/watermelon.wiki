@@ -1,4 +1,4 @@
-# WIP: このシミュレータの前提条件
+# このシミュレータの前提条件
 100 story point(sp)のプロダクトを完成させるためには以下の条件が成り立つと仮定する  
 
 ## Waterfall
@@ -10,13 +10,12 @@
 1~3を満たすためのロジック  
 1. 100spの設計を完成させるには 100design 必要である
     * 100design 完成させるには(1ヶ月に?) `17`という規模の設計力が必要  
-**→ ToDo: Write Calculation Logic**  
 1. 100spの製造を完成させるには 100imprementation 必要である
     * 100imprementation 完成させるには(1ヶ月に?)`10`という規模の製造力が必要  
-**→ ToDo: Write Calculation Logic**  
 1. 100spのテストを完成させるには 100test 必要である
     * 100test 完成させるには(1ヶ月に?)`11`という規模のテスト力が必要  
-**→ ToDo: Write Calculation Logic**  
+
+![calculation logic](https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day6/Standard.jpg)
 
 ### Example
 * ToDo
