@@ -12,18 +12,18 @@
 　　  Goal：前回検討したモデルに基づきシミュレータを作成する
 
 1. 前回の検討資料への追記
-    * 基準
+    * 基準  
 　　<a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day7/standard_addnotes.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day7/standard_addnotes.jpg" width=200></a>
 
-    * WFモデル
+    * WFモデル  
 　　<a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day7/WFModel_addnotes.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day7/WFModel_addnotes.jpg" width=200></a>
 
-    * Scrumモデル
+    * Scrumモデル  
 　　<a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day7/ScrumModel_addnotes.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day7/ScrumModel_addnotes.jpg" width=200></a>
 
 ## 宿題
 * Volume100のモノを作る世界において、WF/Scrum共に4.5ヶ月になるようなヒトのアビリティを決定する（既に定義した値を精査し誤差を無くす）(次回11/16までにslack上で討議)
 
-## ふりかえり 
+## ふりかえり  
 　　<a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day7/KPT.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day7/KPT.jpg" width=200></a>
 
