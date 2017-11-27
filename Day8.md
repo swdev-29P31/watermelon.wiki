@@ -16,11 +16,11 @@
 1. 作業結果  
     2-1. 発表資料作成までのスケジュール検討  
     * 11/30（木）１コマ：シミュレータの作成続き
-    * 12/7 （木）１コマ：シミュレータの作成続き（早く来た人はレポート作成など）
+    * 12/07（木）１コマ：シミュレータの作成続き（早く来た人はレポート作成など）
     * 12/11（月）２コマ：シミュレータの作成続き、発表資料の構成・分担検討
     * 12/14（木）２コマ：予備日（シミュレータの残り or 発表資料作成 or レポート作成）
     * 12/19（火）or 20（水）２コマ：発表資料のマージ、モブで作成、発表練習
-    * 1/9　（火）：内容の思い出し、発表練習  
+    * 01/09（火）：内容の思い出し、発表練習  
 <a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day8/Schedule.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day8/Schedule.jpg" width=400></a>  
 
     2-2. シミュレータのGoalの決定  
