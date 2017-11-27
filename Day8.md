@@ -30,7 +30,7 @@
     2-3. シミュレータの作成  
     * 前回の宿題（パラメータ値の調整）を反映し、一番基本的なモデルは作成完了  
       https://github.com/swdev-29P31/watermelon/pull/3
-    * main関数を作成し、実行時にパラメータを受け取れるところまで完了（期間または人数）  
+    * main関数を作成し実行時にパラメータを受け取れるところまで完了（期間または人数）  
       https://github.com/swdev-29P31/watermelon/pull/4
 
 
