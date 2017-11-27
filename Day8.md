@@ -21,8 +21,7 @@
     * 12/14（木）２コマ：予備日（シミュレータの残り or 発表資料作成 or レポート作成）
     * 12/19（火）or 20（水）２コマ：発表資料のマージ、モブで作成、発表練習
     * 1/9　（火）：内容の思い出し、発表練習  
-
-　　<a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day8/Schedule.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day8/Schedule.jpg" width=400></a>
+<a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day8/Schedule.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day8/Schedule.jpg" width=400></a>  
 
     2-2. シミュレータのGoalの決定  
     * Bugの発生を考慮したシミュレータまでは完成できるように努力する
