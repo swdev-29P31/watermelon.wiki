@@ -14,9 +14,9 @@
 
 1. 作業結果  
     * バグありモデルの検討結果
-        * WF
+        * WF  
           <a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day9/WF.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day9/WF.jpg" width=400></a>
-        * スクラム
+        * スクラム  
           <a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day9/Scrum.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day9/Scrum.jpg" width=400></a>
 
     * 発表資料の作成準備  
