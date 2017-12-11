@@ -19,8 +19,8 @@
     * Scrumモデルに今後の展開として成長率を加味
 
     2-2. 発表資料の作成
-    * 記載する内容について下記のとおり検討  
-<a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day8/Schedule.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day8/Schedule.jpg" width=400></a>  
+    * 記載する内容について下記のとおり検討し、モブにて作成を開始  
+<a href="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day10/PresentationDocument.jpg" target="_blank"><img src="https://raw.githubusercontent.com/wiki/swdev-29P31/watermelon/images/Day10/PresentationDocument.jpg" width=400></a>  
 
 ## 宿題
 * 本日は特になし
