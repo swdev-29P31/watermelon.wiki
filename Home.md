@@ -3,7 +3,7 @@
 * [モデル検討 (ブランチからうつしたいかも)](https://github.com/swdev-29P31/watermelon/wiki/Model)
 
 ## 作業記録
-* [2017年12月20日 第12回](https://github.com/swdev-29P31/watermelon/wiki/Day12)
+* [2017年12月20日 第12回:合計22コマ＋α達成！](https://github.com/swdev-29P31/watermelon/wiki/Day12)
 * [2017年12月14日 第11回](https://github.com/swdev-29P31/watermelon/wiki/Day11)
 * [2017年12月11日 第10回](https://github.com/swdev-29P31/watermelon/wiki/Day10)
 * [2017年11月30日 第9回](https://github.com/swdev-29P31/watermelon/wiki/Day9)
